@@ -1,0 +1,162 @@
+<p align="center">
+  <a href="README.md">English (UK)</a> · <strong>Français</strong> · <a href="README-zh-tw.md">繁體中文</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yihong1120/Construction-Hazard-Detection">Construction Hazard Detection</a> · <a href="https://github.com/yihong1120/CHD-Detect-Dataset">Détection d’objets</a> · <a href="https://github.com/yihong1120/CHD-Pose-Dataset">Estimation de pose</a> · <strong>Classification d’images</strong>
+</p>
+
+<h1 align="center">CHD Classify Dataset</h1>
+
+<p align="center">
+  Un jeu de données <code>YOLO Classify</code> sur les ouvriers, les équipements de protection, les engins de chantier et les véhicules.
+</p>
+
+<p align="center">
+  <strong>46,232</strong> images PNG · <strong>31</strong> classes · <strong>37,658</strong> pour l’entraînement · <strong>8,574</strong> pour la validation
+</p>
+
+<p align="center">
+  <a href="#prise-en-main">Prise en main</a> · <a href="#classes-dobjets">Classes d’objets</a> · <a href="#format-des-annotations">Format des annotations</a> · <a href="#statistiques-du-jeu-de-données">Statistiques du jeu de données</a> · <a href="#galerie">Galerie</a> · <a href="#qualité-et-limites">Qualité et limites</a> · <a href="#citation">Citation</a> · <a href="#sources-et-licence">Sources et licence</a>
+</p>
+
+## Exemples annotés
+
+![Pelle, Benne, Casque, Cône](examples/fr/example-a.jpg)
+
+## Prise en main
+
+Placez les dossiers locaux à côté de ce README. Le dépôt Git ne contient que des exemples. Exécutez les commandes à la racine du jeu de données.
+
+```text
+yolo26_classify_dataset/
+├── train/
+│   ├── excavator/*.png
+│   ├── helmet/*.png
+│   └── ...
+└── val/
+    ├── excavator/*.png
+    ├── helmet/*.png
+    └── ...
+```
+
+### Vérifier la répartition
+
+```bash
+diff <(ls -1 train) <(ls -1 val)
+find train -name '*.png' | wc -l  # 37658
+find val -name '*.png' | wc -l    # 8574
+```
+
+### Entraîner un modèle
+
+```bash
+python3 -m pip install ultralytics
+yolo classify train model=yolo26n-cls.pt data="$PWD" imgsz=224 epochs=100
+```
+
+## Classes d’objets
+
+Les identifiants suivent l’ordre alphabétique des dossiers. Les effectifs comptent les images recadrées.
+
+| ID | Classe | Entraînement | Validation | Total |
+|---:|---|---:|---:|---:|
+| 0 | [`aerial_work_platform`](examples/fr/example-d.jpg) | 529 | 86 | 615 |
+| 1 | [`asphalt_paver`](examples/fr/example-c.jpg) | 75 | 12 | 87 |
+| 2 | [`bicycle`](examples/fr/example-f.jpg) | 506 | 87 | 593 |
+| 3 | [`box_truck`](examples/fr/example-e.jpg) | 177 | 25 | 202 |
+| 4 | [`bulldozer`](examples/fr/example-c.jpg) | 202 | 35 | 237 |
+| 5 | [`bus`](examples/fr/example-f.jpg) | 445 | 66 | 511 |
+| 6 | [`car`](examples/fr/example-f.jpg) | 2,016 | 442 | 2,458 |
+| 7 | [`concrete_mixer_truck`](examples/fr/example-d.jpg) | 415 | 149 | 564 |
+| 8 | [`concrete_pump_truck`](examples/fr/example-d.jpg) | 172 | 24 | 196 |
+| 9 | [`crane`](examples/fr/example-d.jpg) | 633 | 131 | 764 |
+| 10 | [`dump_truck`](examples/fr/example-a.jpg) | 851 | 301 | 1,152 |
+| 11 | [`excavator`](examples/fr/example-a.jpg) | 1,158 | 384 | 1,542 |
+| 12 | [`fire_truck`](examples/fr/example-e.jpg) | 332 | 47 | 379 |
+| 13 | [`flatbed_truck`](examples/fr/example-e.jpg) | 194 | 52 | 246 |
+| 14 | [`forklift`](examples/fr/example-d.jpg) | 453 | 55 | 508 |
+| 15 | [`helmet`](examples/fr/example-a.jpg) | 2,832 | 585 | 3,417 |
+| 16 | [`loader`](examples/fr/example-d.jpg) | 588 | 100 | 688 |
+| 17 | [`mask`](examples/fr/example-b.jpg) | 409 | 114 | 523 |
+| 18 | [`motorcycle`](examples/fr/example-f.jpg) | 471 | 63 | 534 |
+| 19 | [`no_helmet`](examples/fr/example-b.jpg) | 2,944 | 691 | 3,635 |
+| 20 | [`no_mask`](examples/fr/example-b.jpg) | 1,608 | 373 | 1,981 |
+| 21 | [`no_safety_vest`](examples/fr/example-b.jpg) | 3,329 | 693 | 4,022 |
+| 22 | [`person`](examples/fr/example-b.jpg) | 10,757 | 2,343 | 13,100 |
+| 23 | [`pickup_truck`](examples/fr/example-e.jpg) | 385 | 64 | 449 |
+| 24 | [`piling_rig`](examples/fr/example-d.jpg) | 188 | 24 | 212 |
+| 25 | [`road_roller`](examples/fr/example-c.jpg) | 233 | 47 | 280 |
+| 26 | [`safety_cone`](examples/fr/example-a.jpg) | 1,961 | 760 | 2,721 |
+| 27 | [`safety_vest`](examples/fr/example-b.jpg) | 2,157 | 529 | 2,686 |
+| 28 | [`semi_trailer`](examples/fr/example-e.jpg) | 259 | 43 | 302 |
+| 29 | [`utility_pole`](examples/fr/example-c.jpg) | 917 | 141 | 1,058 |
+| 30 | [`van`](examples/fr/example-f.jpg) | 462 | 108 | 570 |
+
+## Format des annotations
+
+Chaque PNG reçoit la classe de son dossier. Une scène peut produire plusieurs images. Réservez `no_helmet`, `no_mask` et `no_safety_vest` aux zones visibles. Une zone masquée ne prouve pas l’absence de protection.
+
+## Statistiques du jeu de données
+
+La classe la plus fréquente est `person` (13 100 images), la plus rare est `asphalt_paver` (87). Présentez le rappel par classe avec l’exactitude globale.
+
+[Rapport complet](reports/fr/dataset-report.pdf) · [Statistiques](reports/fr/dataset-statistics.pdf) · [Classes](metadata/classes.csv) · [Cooccurrence](metadata/cooccurrence.csv)
+
+### Vue en sept graphiques
+
+![Vue en sept graphiques](charts/fr/dataset-statistics.png)
+
+### Mesures par classe
+
+![Mesures par classe](charts/fr/class-metrics.png)
+
+### Cooccurrence des classes
+
+![Cooccurrence des classes](charts/fr/cooccurrence-counts.png)
+
+Les images sont regroupées par ensemble et empreinte SHA-256 de la source (8 647 groupes). Chaque paire compte une fois par groupe. La diagonale donne les effectifs par classe et la couleur indique la proportion par ligne.
+
+## Galerie
+
+### Personnes, protections et infrastructures
+
+![Gilet, Sans gilet, Sans casque, Masque, Sans masque, Personne](examples/fr/example-b.jpg)
+
+### Travaux routiers et génie civil
+
+![Finisseur, Compacteur, Bouteur, Poteau](examples/fr/example-c.jpg)
+
+### Engins de chantier
+
+![Nacelle, Chariot élévateur, Grue, Sonnette, Chargeuse, Camion malaxeur, Pompe à béton](examples/fr/example-d.jpg)
+
+### Transport et secours
+
+![Fourgon caisse, Camion plateau, Camion de pompiers, Semi-remorque, Pick-up](examples/fr/example-e.jpg)
+
+### Circulation routière
+
+![Vélo, Moto, Bus, Voiture, Fourgonnette](examples/fr/example-f.jpg)
+
+## Qualité et limites
+
+Le petit côté de 9 393 images mesure moins de 32 pixels. Vérifiez leurs étiquettes manuellement et contrôlez qu’aucune scène ne figure dans les deux ensembles avant de publier les résultats.
+
+## Citation
+
+Citez le dépôt et indiquez la version locale utilisée.
+
+[CHD Classify Dataset](https://github.com/yihong1120/yolo26_classify_dataset)
+
+[CITATION.cff](CITATION.cff)
+
+## Sources et licence
+
+Les images proviennent de la collection de détection CHD. La confidentialité et les droits des tiers restent à vérifier. Aucune licence de redistribution n’est confirmée.
+
+[LICENSE](LICENSE)
+
+## Contribuer
+
+Pour corriger une étiquette, précisez le sous-ensemble, le fichier, la classe actuelle, la classe proposée et le motif.

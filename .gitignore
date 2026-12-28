@@ -2,3 +2,13 @@
 /*
 !/.gitignore
 !/README.md
+
+!/README-fr.md
+!/README-zh-tw.md
+!/CITATION.cff
+!/LICENSE
+!/metadata/
+!/charts/
+!/reports/
+!/examples/
+/examples/*.png
