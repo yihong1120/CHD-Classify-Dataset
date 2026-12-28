@@ -1,0 +1,4 @@
+# Keep images, review artifacts and source metadata in the local working copy.
+/*
+!/.gitignore
+!/README.md
