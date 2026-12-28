@@ -146,18 +146,41 @@ Le petit côté de 9 393 images mesure moins de 32 pixels. Vérifiez leurs étiq
 
 ## Citation
 
-Citez le dépôt et indiquez la version locale utilisée.
+Citez la révision utilisée. Les exemples renvoient à [commit `358156b`](https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b). Précisez la version locale des données dans la méthodologie. [Métadonnées de citation](./CITATION.cff)
 
-[CHD Classify Dataset](https://github.com/yihong1120/CHD-Classify-Dataset)
+**BibTeX**
 
-[CITATION.cff](CITATION.cff)
+```bibtex
+@misc{chd_classify_dataset,
+  author    = {{yihong1120}},
+  title     = {{CHD Classify Dataset}},
+  year      = {2026},
+  publisher = {GitHub},
+  version   = {358156b},
+  url       = {https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b}
+}
+```
+
+**Référence suggérée au format APA**
+
+> yihong1120. (2026). *CHD Classify Dataset* (Commit 358156b) [Dépôt GitHub]. GitHub. <https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b>
+
+Si vous avez également utilisé le [logiciel Construction Hazard Detection](https://github.com/yihong1120/Construction-Hazard-Detection#citation), citez séparément la version utilisée. Le [DOI Zenodo de la version v6.0.0](https://doi.org/10.5281/zenodo.25186297) désigne uniquement le logiciel.
 
 ## Sources et licence
 
-Les images proviennent de la collection de détection CHD. La confidentialité et les droits des tiers restent à vérifier. Aucune licence de redistribution n’est confirmée.
+Les images PNG proviennent de la collection locale de détection CHD. Le dossier parent indique la classe. Les crédits et licences des images restent à vérifier.
 
-[LICENSE](LICENSE)
+### Licence ouverte
+
+Aucune licence ouverte n’a été déclarée pour ce dépôt. [LICENSE](LICENSE)
+
+### Contenus de tiers
+
+Vérifiez les autorisations et les obligations de mention de chaque image et annotation source avant toute réutilisation ou redistribution.
 
 ## Contribuer
 
-Pour corriger une étiquette, précisez le sous-ensemble, le fichier, la classe actuelle, la classe proposée et le motif.
+Signalez les erreurs dans [Issues](https://github.com/yihong1120/CHD-Classify-Dataset/issues). Précisez la révision, le fichier et la correction proposée. Pour une erreur de classe, indiquez le sous-ensemble et l’identifiant de classe. Pour une source, ajoutez son URL, sa version et sa licence.
+
+[Haut de page](#chd-classify-dataset) · [Classes d’objets](#classes-dobjets) · [Detect](https://github.com/yihong1120/CHD-Detect-Dataset/blob/main/README-fr.md) · [Pose](https://github.com/yihong1120/CHD-Pose-Dataset/blob/main/README-fr.md) · [OBB](https://github.com/yihong1120/CHD-OBB-Dataset/blob/main/README-fr.md) · [Segment](https://github.com/yihong1120/CHD-Segment-Dataset/blob/main/README-fr.md) · [Semantic](https://github.com/yihong1120/CHD-Semantic-Dataset/blob/main/README-fr.md) · [Depth](https://github.com/yihong1120/CHD-Depth-Dataset/blob/main/README-fr.md)

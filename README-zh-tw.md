@@ -146,18 +146,41 @@ yolo classify train model=yolo26n-cls.pt data="$PWD" imgsz=224 epochs=100
 
 ## 引用方式
 
-引用時請附上儲存庫連結與使用的本機資料版本。
+請引用實際使用的版本。以下範例引用 [commit `358156b`](https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b)。 請在研究方法中註明本機資料集版本。 [引用資料檔](./CITATION.cff)
 
-[CHD Classify Dataset](https://github.com/yihong1120/CHD-Classify-Dataset)
+**BibTeX**
 
-[CITATION.cff](CITATION.cff)
+```bibtex
+@misc{chd_classify_dataset,
+  author    = {{yihong1120}},
+  title     = {{CHD Classify Dataset}},
+  year      = {2026},
+  publisher = {GitHub},
+  version   = {358156b},
+  url       = {https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b}
+}
+```
+
+**建議引用格式（APA）**
+
+> yihong1120. (2026). *CHD Classify Dataset* (Commit 358156b) [GitHub 儲存庫]. GitHub. <https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b>
+
+若也使用了 [Construction Hazard Detection 軟體](https://github.com/yihong1120/Construction-Hazard-Detection#citation)，請另行引用實際使用的軟體版本。[Zenodo DOI](https://doi.org/10.5281/zenodo.25186297) 僅對應主程式 v6.0.0。
 
 ## 來源與授權
 
-裁圖來自 CHD 偵測資料集的原始影像。隱私與第三方權利仍待審查，目前尚未確認再散布授權。
+PNG 裁圖來自本機 CHD 偵測影像集，類別由上一層資料夾決定。原圖的署名與授權仍待查核。
 
-[LICENSE](LICENSE)
+### 開放授權
+
+此儲存庫尚未公布開放授權。 [LICENSE](LICENSE)
+
+### 第三方素材
+
+重用或散布前，請逐一確認原圖與上游標註的使用權限及署名要求。
 
 ## 參與貢獻
 
-回報錯標時，請提供訓練或驗證分割、檔名、目前類別、建議類別與原因。
+請透過 [Issues](https://github.com/yihong1120/CHD-Classify-Dataset/issues) 回報問題，附上版本、檔名與建議修正。若為錯標，請補充分割與類別編號。若能追溯來源，請附上網址、版本及授權資訊。
+
+[回到頁首](#chd-classify-dataset) · [物件類別](#物件類別) · [Detect](https://github.com/yihong1120/CHD-Detect-Dataset/blob/main/README-zh-tw.md) · [Pose](https://github.com/yihong1120/CHD-Pose-Dataset/blob/main/README-zh-tw.md) · [OBB](https://github.com/yihong1120/CHD-OBB-Dataset/blob/main/README-zh-tw.md) · [Segment](https://github.com/yihong1120/CHD-Segment-Dataset/blob/main/README-zh-tw.md) · [Semantic](https://github.com/yihong1120/CHD-Semantic-Dataset/blob/main/README-zh-tw.md) · [Depth](https://github.com/yihong1120/CHD-Depth-Dataset/blob/main/README-zh-tw.md)

@@ -146,18 +146,41 @@ Group crops by split and source SHA-256 (8,647 groups). Each group counts once p
 
 ## Citation
 
-Cite the repository and record the local dataset version used.
+Cite the revision you used. The examples refer to [commit `358156b`](https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b). Record the local dataset version in your methods. [Citation metadata](./CITATION.cff)
 
-[CHD Classify Dataset](https://github.com/yihong1120/CHD-Classify-Dataset)
+**BibTeX**
 
-[CITATION.cff](CITATION.cff)
+```bibtex
+@misc{chd_classify_dataset,
+  author    = {{yihong1120}},
+  title     = {{CHD Classify Dataset}},
+  year      = {2026},
+  publisher = {GitHub},
+  version   = {358156b},
+  url       = {https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b}
+}
+```
+
+**Suggested APA citation**
+
+> yihong1120. (2026). *CHD Classify Dataset* (Commit 358156b) [GitHub repository]. GitHub. <https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b>
+
+If you also used the [Construction Hazard Detection software](https://github.com/yihong1120/Construction-Hazard-Detection#citation), cite its version separately. The [Zenodo DOI for v6.0.0](https://doi.org/10.5281/zenodo.25186297) identifies the software only.
 
 ## Sources and licence
 
-Crops come from the CHD detection image collection. Privacy and third-party rights remain under review. No redistribution licence has been confirmed.
+The PNG crops come from the local CHD detection image collection. Each parent folder supplies one class label. Original image credits and licences still need verification.
 
-[LICENSE](LICENSE)
+### Open licence
+
+No open licence has been declared for this repository. [LICENSE](LICENSE)
+
+### Third-party material
+
+Check permissions and attribution requirements for each original image and upstream annotation before reuse or redistribution.
 
 ## Contributing
 
-For a label correction, include the split, filename, current class, proposed class and reason.
+Report errors in [Issues](https://github.com/yihong1120/CHD-Classify-Dataset/issues). Include the revision, file name and suggested correction. For label errors, include the split and class ID. For source information, include the URL, version and licence.
+
+[Back to top](#chd-classify-dataset) · [Object classes](#object-classes) · [Detect](https://github.com/yihong1120/CHD-Detect-Dataset) · [Pose](https://github.com/yihong1120/CHD-Pose-Dataset) · [OBB](https://github.com/yihong1120/CHD-OBB-Dataset) · [Segment](https://github.com/yihong1120/CHD-Segment-Dataset) · [Semantic](https://github.com/yihong1120/CHD-Semantic-Dataset) · [Depth](https://github.com/yihong1120/CHD-Depth-Dataset)
