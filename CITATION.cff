@@ -5,5 +5,5 @@ authors:
   - name: yihong1120
 message: Please cite the repository revision and the local dataset snapshot used.
 abstract: Image classification dataset with 46,232 crops across 31 classes.
-repository: https://github.com/yihong1120/yolo26_classify_dataset
-url: https://github.com/yihong1120/yolo26_classify_dataset
+repository: https://github.com/yihong1120/CHD-Classify-Dataset
+url: https://github.com/yihong1120/CHD-Classify-Dataset

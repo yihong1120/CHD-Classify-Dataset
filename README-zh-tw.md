@@ -147,7 +147,7 @@ yolo classify train model=yolo26n-cls.pt data="$PWD" imgsz=224 epochs=100
 
 引用時請附上儲存庫連結與使用的本機資料版本。
 
-[CHD Classify Dataset](https://github.com/yihong1120/yolo26_classify_dataset)
+[CHD Classify Dataset](https://github.com/yihong1120/CHD-Classify-Dataset)
 
 [CITATION.cff](CITATION.cff)
 

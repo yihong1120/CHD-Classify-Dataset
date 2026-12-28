@@ -147,7 +147,7 @@ Le petit côté de 9 393 images mesure moins de 32 pixels. Vérifiez leurs étiq
 
 Citez le dépôt et indiquez la version locale utilisée.
 
-[CHD Classify Dataset](https://github.com/yihong1120/yolo26_classify_dataset)
+[CHD Classify Dataset](https://github.com/yihong1120/CHD-Classify-Dataset)
 
 [CITATION.cff](CITATION.cff)
 

@@ -147,7 +147,7 @@ Group crops by split and source SHA-256 (8,647 groups). Each group counts once p
 
 Cite the repository and record the local dataset version used.
 
-[CHD Classify Dataset](https://github.com/yihong1120/yolo26_classify_dataset)
+[CHD Classify Dataset](https://github.com/yihong1120/CHD-Classify-Dataset)
 
 [CITATION.cff](CITATION.cff)
 
