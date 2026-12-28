@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yihong1120/Construction-Hazard-Detection">Construction Hazard Detection</a> · <a href="https://github.com/yihong1120/CHD-Detect-Dataset">Object detection</a> · <a href="https://github.com/yihong1120/CHD-Pose-Dataset">Pose estimation</a> · <strong>Image classification</strong>
+  <a href="https://github.com/yihong1120/Construction-Hazard-Detection">Construction Hazard Detection</a> · <a href="https://github.com/yihong1120/CHD-Detect-Dataset">Object detection</a> · <a href="https://github.com/yihong1120/CHD-Pose-Dataset">Pose estimation</a> · <strong>Image classification</strong><br>
+  <a href="https://github.com/yihong1120/CHD-OBB-Dataset">Oriented bounding boxes</a> · <a href="https://github.com/yihong1120/CHD-Segment-Dataset">Instance segmentation</a> · <a href="https://github.com/yihong1120/CHD-Semantic-Dataset">Semantic segmentation</a> · <a href="https://github.com/yihong1120/CHD-Depth-Dataset">Monocular depth estimation</a>
 </p>
 
 <h1 align="center">CHD Classify Dataset</h1>

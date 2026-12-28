@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yihong1120/Construction-Hazard-Detection">Construction Hazard Detection</a> · <a href="https://github.com/yihong1120/CHD-Detect-Dataset">物件偵測</a> · <a href="https://github.com/yihong1120/CHD-Pose-Dataset">姿態估計</a> · <strong>影像分類</strong>
+  <a href="https://github.com/yihong1120/Construction-Hazard-Detection">Construction Hazard Detection</a> · <a href="https://github.com/yihong1120/CHD-Detect-Dataset/blob/main/README-zh-tw.md">Detect 物件偵測</a> · <a href="https://github.com/yihong1120/CHD-Pose-Dataset/blob/main/README-zh-tw.md">Pose 姿態估計</a> · <strong>Classify 影像分類</strong><br>
+  <a href="https://github.com/yihong1120/CHD-OBB-Dataset/blob/main/README-zh-tw.md">OBB 旋轉框</a> · <a href="https://github.com/yihong1120/CHD-Segment-Dataset/blob/main/README-zh-tw.md">Segment 實例分割</a> · <a href="https://github.com/yihong1120/CHD-Semantic-Dataset/blob/main/README-zh-tw.md">Semantic 語意分割</a> · <a href="https://github.com/yihong1120/CHD-Depth-Dataset/blob/main/README-zh-tw.md">Depth 單目深度估測</a>
 </p>
 
 <h1 align="center">CHD Classify Dataset</h1>

@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yihong1120/Construction-Hazard-Detection">Construction Hazard Detection</a> · <a href="https://github.com/yihong1120/CHD-Detect-Dataset">Détection d’objets</a> · <a href="https://github.com/yihong1120/CHD-Pose-Dataset">Estimation de pose</a> · <strong>Classification d’images</strong>
+  <a href="https://github.com/yihong1120/Construction-Hazard-Detection">Construction Hazard Detection</a> · <a href="https://github.com/yihong1120/CHD-Detect-Dataset/blob/main/README-fr.md">Détection d’objets</a> · <a href="https://github.com/yihong1120/CHD-Pose-Dataset/blob/main/README-fr.md">Estimation de pose</a> · <strong>Classification d’images</strong><br>
+  <a href="https://github.com/yihong1120/CHD-OBB-Dataset/blob/main/README-fr.md">Boîtes englobantes orientées</a> · <a href="https://github.com/yihong1120/CHD-Segment-Dataset/blob/main/README-fr.md">Segmentation d’instances</a> · <a href="https://github.com/yihong1120/CHD-Semantic-Dataset/blob/main/README-fr.md">Segmentation sémantique</a> · <a href="https://github.com/yihong1120/CHD-Depth-Dataset/blob/main/README-fr.md">Estimation monoculaire de profondeur</a>
 </p>
 
 <h1 align="center">CHD Classify Dataset</h1>
