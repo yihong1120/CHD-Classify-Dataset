@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 type: dataset
+license: CC-BY-4.0
 title: CHD Classify Dataset
 doi: 10.5281/zenodo.25780367
 authors:

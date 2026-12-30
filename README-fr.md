@@ -187,11 +187,17 @@ Les images PNG proviennent de la collection locale de détection CHD. Le dossier
 
 ### Licence ouverte
 
-Aucune licence ouverte n’a été déclarée pour ce dépôt. [LICENSE](LICENSE)
+L’équipe publie ses créations sous **[licence Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE)** dans la limite des droits dont elle dispose. Cela couvre la documentation, les étiquettes de classification, les définitions des classes, les graphiques et les rapports concernés dans le dépôt et l’archive.
+
+Vous pouvez partager, adapter et exploiter ces contenus à des fins commerciales. Lors de la diffusion de l’original ou d’une adaptation, citez les auteurs et la source, ajoutez un lien vers la [licence](https://creativecommons.org/licenses/by/4.0/) et indiquez les modifications éventuelles. Consultez le [résumé en français](https://creativecommons.org/licenses/by/4.0/deed.fr).
+
+**Exemple de mention pour un contenu non modifié**
+
+> [CHD Classify Dataset](https://github.com/yihong1120/CHD-Classify-Dataset), yihong1120, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), sans modification.
 
 ### Contenus de tiers
 
-Vérifiez les autorisations et les obligations de mention de chaque image et annotation source avant toute réutilisation ou redistribution.
+La licence CC BY 4.0 du projet exclut les images originales et leurs recadrages, les images de tiers figurant dans les exemples et les rapports, ainsi que les annotations issues des jeux sources. Avant d’utiliser ou de diffuser des fichiers contenant ces éléments, vérifiez les autorisations et les obligations d’attribution applicables.
 
 ## Contribuer
 

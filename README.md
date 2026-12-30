@@ -187,11 +187,17 @@ The PNG crops come from the local CHD detection image collection. Each parent fo
 
 ### Open licence
 
-No open licence has been declared for this repository. [LICENSE](LICENSE)
+The team releases its original material under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE)** wherever it holds the necessary rights. This covers eligible documentation, classification labels, class definitions, charts and reports in the repository and download.
+
+You may share, adapt and use this material commercially. When sharing original or adapted material, credit the creators and source, link to the [licence](https://creativecommons.org/licenses/by/4.0/) and indicate any changes. See the [licence summary](https://creativecommons.org/licenses/by/4.0/deed.en).
+
+**Example attribution for unmodified material**
+
+> [CHD Classify Dataset](https://github.com/yihong1120/CHD-Classify-Dataset), yihong1120, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), unmodified.
 
 ### Third-party material
 
-Check permissions and attribution requirements for each original image and upstream annotation before reuse or redistribution.
+The project’s CC BY 4.0 licence excludes original images and their crops, third-party images in examples and reports, and upstream annotations. Check the applicable permissions and attribution requirements before using or distributing files that contain these materials.
 
 ## Contributing
 

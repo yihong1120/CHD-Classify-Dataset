@@ -187,11 +187,17 @@ PNG 裁圖來自本機 CHD 偵測影像集，類別由上一層資料夾決定�
 
 ### 開放授權
 
-此儲存庫尚未公布開放授權。 [LICENSE](LICENSE)
+團隊有權授權的原創內容採用 **[創用 CC 姓名標示 4.0 國際（CC BY 4.0）](LICENSE)**。適用範圍包括本儲存庫及下載包中的文件、分類標籤、類別定義、統計圖表及報告。
+
+你可以分享、修改及商業使用這些內容。分享原作或改作時，請註明作者與來源、附上[授權連結](https://creativecommons.org/licenses/by/4.0/)，並標示是否修改。詳見[繁體中文授權摘要](https://creativecommons.org/licenses/by/4.0/deed.zh-hant)。
+
+**署名範例**（以未修改的內容為例）
+
+> [CHD Classify Dataset](https://github.com/yihong1120/CHD-Classify-Dataset)，yihong1120，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，未修改。
 
 ### 第三方素材
 
-重用或散布前，請逐一確認原圖與上游標註的使用權限及署名要求。
+原始影像及其裁切圖、示例圖與報告中的第三方影像，以及上游標註，均不在本專案的 CC BY 4.0 授權範圍內。使用或散布含有這些素材的檔案前，請先確認各自的授權與署名要求。
 
 ## 參與貢獻
 
