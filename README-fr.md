@@ -10,6 +10,15 @@
 <h1 align="center">CHD Classify Dataset</h1>
 
 <p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25780367"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25780367.svg" alt="DOI Zenodo de toutes les versions"></a>
+  <a href="#format-des-annotations"><img src="https://img.shields.io/badge/YOLO-Classify-0069B4" alt="Format des annotations YOLO Classify"></a>
+  <a href="https://huggingface.co/yihong1120/Construction-Hazard-Classification"><img src="https://img.shields.io/badge/Hugging%20Face-YOLO26-FFD21E?logo=huggingface" alt="Modèles YOLO26 sur Hugging Face"></a>
+  <a href="https://huggingface.co/yihong1120/Construction-Hazard-Classification/blob/main/BENCHMARKS.md"><img src="https://img.shields.io/badge/Validation-15%20configurations-5156B8" alt="Résultats de validation des 15 configurations YOLO26"></a>
+  <a href="#sources-et-licence"><img src="https://img.shields.io/badge/Cr%C3%A9ations%20originales-CC%20BY%204.0-00765A?logo=creativecommons&amp;logoColor=white" alt="CC BY 4.0 pour les créations originales et exclusions pour les contenus tiers"></a>
+  <a href="CITATION.cff"><img src="https://img.shields.io/badge/Citation-CFF-35516D" alt="Métadonnées de citation du jeu de données au format CFF"></a>
+</p>
+
+<p align="center">
   Un jeu de données <code>YOLO Classify</code> sur les ouvriers, les équipements de protection, les engins de chantier et les véhicules.
 </p>
 
@@ -150,7 +159,7 @@ Le petit côté de 9 393 images mesure moins de 32 pixels. Vérifiez leurs étiq
 
 ## Citation
 
-Citez la révision utilisée. Les exemples renvoient à [commit `358156b`](https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b). Précisez la version locale des données dans la méthodologie. [Métadonnées de citation](./CITATION.cff)
+Citez la version utilisée. Le [DOI commun à toutes les versions](https://doi.org/10.5281/zenodo.25780367) identifie le dépôt dans son ensemble. Les exemples ci-dessous citent [la version v1.0.0](https://doi.org/10.5281/zenodo.25780368) du dépôt GitHub archivée sur Zenodo. Si vous avez utilisé le jeu de données complet disponible sur OneDrive, précisez aussi la date du téléchargement dans votre méthodologie. [Métadonnées de citation](./CITATION.cff)
 
 **BibTeX**
 
@@ -159,15 +168,16 @@ Citez la révision utilisée. Les exemples renvoient à [commit `358156b`](https
   author    = {{yihong1120}},
   title     = {{CHD Classify Dataset}},
   year      = {2026},
-  publisher = {GitHub},
-  version   = {358156b},
-  url       = {https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b}
+  publisher = {Zenodo},
+  version   = {v1.0.0},
+  doi       = {10.5281/zenodo.25780368},
+  url       = {https://doi.org/10.5281/zenodo.25780368}
 }
 ```
 
 **Référence suggérée au format APA**
 
-> yihong1120. (2026). *CHD Classify Dataset* (Commit 358156b) [Dépôt GitHub]. GitHub. <https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b>
+> yihong1120. (2026). *CHD Classify Dataset* (Version 1.0.0) [GitHub repository archive]. Zenodo. <https://doi.org/10.5281/zenodo.25780368>
 
 Si vous avez également utilisé le [logiciel Construction Hazard Detection](https://github.com/yihong1120/Construction-Hazard-Detection#citation), citez séparément la version utilisée. Le [DOI Zenodo de la version v6.0.0](https://doi.org/10.5281/zenodo.25186297) désigne uniquement le logiciel.
 

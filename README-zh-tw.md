@@ -10,6 +10,15 @@
 <h1 align="center">CHD Classify Dataset</h1>
 
 <p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25780367"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25780367.svg" alt="所有版本的 Zenodo DOI"></a>
+  <a href="#標註格式"><img src="https://img.shields.io/badge/YOLO-Classify-0069B4" alt="YOLO Classify 標註格式"></a>
+  <a href="https://huggingface.co/yihong1120/Construction-Hazard-Classification"><img src="https://img.shields.io/badge/Hugging%20Face-YOLO26-FFD21E?logo=huggingface" alt="Hugging Face 上的 YOLO26 模型"></a>
+  <a href="https://huggingface.co/yihong1120/Construction-Hazard-Classification/blob/main/BENCHMARKS.md"><img src="https://img.shields.io/badge/%E9%A9%97%E8%AD%89%E7%B5%90%E6%9E%9C-15%20%E7%B5%84-5156B8" alt="YOLO26 的 15 組驗證結果"></a>
+  <a href="#來源與授權"><img src="https://img.shields.io/badge/%E5%8E%9F%E5%89%B5%E5%85%A7%E5%AE%B9-CC%20BY%204.0-00765A?logo=creativecommons&amp;logoColor=white" alt="原創內容的 CC BY 4.0 授權與第三方素材的適用範圍"></a>
+  <a href="CITATION.cff"><img src="https://img.shields.io/badge/%E5%BC%95%E7%94%A8-CFF-35516D" alt="資料集的 CFF 引用檔"></a>
+</p>
+
+<p align="center">
   用於 <code>YOLO Classify</code> 的工地影像分類資料集，涵蓋人員、防護裝備、施工機具與道路車輛。
 </p>
 
@@ -150,7 +159,7 @@ yolo classify train model=yolo26n-cls.pt data="$PWD" imgsz=224 epochs=100
 
 ## 引用方式
 
-請引用實際使用的版本。以下範例引用 [commit `358156b`](https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b)。 請在研究方法中註明本機資料集版本。 [引用資料檔](./CITATION.cff)
+請引用實際使用的版本。[通用 DOI](https://doi.org/10.5281/zenodo.25780367) 涵蓋所有版本，以下範例引用 [v1.0.0 的 DOI](https://doi.org/10.5281/zenodo.25780368)。Zenodo 封存的是 GitHub 儲存庫。若從 OneDrive 下載完整資料集，請在研究方法中一併記錄下載日期。[引用資料檔](./CITATION.cff)
 
 **BibTeX**
 
@@ -159,15 +168,16 @@ yolo classify train model=yolo26n-cls.pt data="$PWD" imgsz=224 epochs=100
   author    = {{yihong1120}},
   title     = {{CHD Classify Dataset}},
   year      = {2026},
-  publisher = {GitHub},
-  version   = {358156b},
-  url       = {https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b}
+  publisher = {Zenodo},
+  version   = {v1.0.0},
+  doi       = {10.5281/zenodo.25780368},
+  url       = {https://doi.org/10.5281/zenodo.25780368}
 }
 ```
 
 **建議引用格式（APA）**
 
-> yihong1120. (2026). *CHD Classify Dataset* (Commit 358156b) [GitHub 儲存庫]. GitHub. <https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b>
+> yihong1120. (2026). *CHD Classify Dataset* (Version 1.0.0) [GitHub repository archive]. Zenodo. <https://doi.org/10.5281/zenodo.25780368>
 
 若也使用了 [Construction Hazard Detection 軟體](https://github.com/yihong1120/Construction-Hazard-Detection#citation)，請另行引用實際使用的軟體版本。[Zenodo DOI](https://doi.org/10.5281/zenodo.25186297) 僅對應主程式 v6.0.0。
 

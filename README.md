@@ -10,6 +10,15 @@
 <h1 align="center">CHD Classify Dataset</h1>
 
 <p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25780367"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25780367.svg" alt="Zenodo DOI for all releases"></a>
+  <a href="#annotation-format"><img src="https://img.shields.io/badge/YOLO-Classify-0069B4" alt="YOLO Classify annotation format"></a>
+  <a href="https://huggingface.co/yihong1120/Construction-Hazard-Classification"><img src="https://img.shields.io/badge/Hugging%20Face-YOLO26-FFD21E?logo=huggingface" alt="YOLO26 models on Hugging Face"></a>
+  <a href="https://huggingface.co/yihong1120/Construction-Hazard-Classification/blob/main/BENCHMARKS.md"><img src="https://img.shields.io/badge/Validation-15%20configurations-5156B8" alt="Validation results for 15 YOLO26 configurations"></a>
+  <a href="#sources-and-licence"><img src="https://img.shields.io/badge/Original%20work-CC%20BY%204.0-00765A?logo=creativecommons&amp;logoColor=white" alt="CC BY 4.0 for original material and third-party exclusions"></a>
+  <a href="CITATION.cff"><img src="https://img.shields.io/badge/Citation-CFF-35516D" alt="Dataset citation metadata in CFF format"></a>
+</p>
+
+<p align="center">
   A <code>YOLO Classify</code> dataset of construction workers, protective equipment, machinery and road vehicles.
 </p>
 
@@ -150,7 +159,7 @@ Group crops by split and source SHA-256 (8,647 groups). Each group counts once p
 
 ## Citation
 
-Cite the revision you used. The examples refer to [commit `358156b`](https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b). Record the local dataset version in your methods. [Citation metadata](./CITATION.cff)
+Cite the version you used. The [DOI for all releases](https://doi.org/10.5281/zenodo.25780367) identifies the repository as a whole. The examples below cite the [v1.0.0 archive](https://doi.org/10.5281/zenodo.25780368). Zenodo archives the GitHub repository. If you used the full dataset from OneDrive, also report the download date in your methods. [Citation metadata](./CITATION.cff)
 
 **BibTeX**
 
@@ -159,15 +168,16 @@ Cite the revision you used. The examples refer to [commit `358156b`](https://git
   author    = {{yihong1120}},
   title     = {{CHD Classify Dataset}},
   year      = {2026},
-  publisher = {GitHub},
-  version   = {358156b},
-  url       = {https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b}
+  publisher = {Zenodo},
+  version   = {v1.0.0},
+  doi       = {10.5281/zenodo.25780368},
+  url       = {https://doi.org/10.5281/zenodo.25780368}
 }
 ```
 
 **Suggested APA citation**
 
-> yihong1120. (2026). *CHD Classify Dataset* (Commit 358156b) [GitHub repository]. GitHub. <https://github.com/yihong1120/CHD-Classify-Dataset/tree/358156b59e0f87cdce7cd01153ad49284380113b>
+> yihong1120. (2026). *CHD Classify Dataset* (Version 1.0.0) [GitHub repository archive]. Zenodo. <https://doi.org/10.5281/zenodo.25780368>
 
 If you also used the [Construction Hazard Detection software](https://github.com/yihong1120/Construction-Hazard-Detection#citation), cite its version separately. The [Zenodo DOI for v6.0.0](https://doi.org/10.5281/zenodo.25186297) identifies the software only.
 
