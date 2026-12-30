@@ -27,6 +27,10 @@
 
 ## Quick start
 
+[Download the dataset (OneDrive)](https://1drv.ms/u/c/fe8347250d266d29/IQBhF-LTyKpLTZLfaRiCAx79AbXC_SSnKI6Qzs3AUbaR2Xk?e=tRtaAX) · [YOLO26 models (Hugging Face)](https://huggingface.co/yihong1120/Construction-Hazard-Classification) · [Benchmarks](https://huggingface.co/yihong1120/Construction-Hazard-Classification/blob/main/BENCHMARKS.md)
+
+Access may require permission. The benchmarks cover five PyTorch checkpoints and ten TensorRT engines on the original validation split.
+
 Place the local image folders beside this README. The Git repository includes examples only. Run the commands from the dataset root.
 
 ```text

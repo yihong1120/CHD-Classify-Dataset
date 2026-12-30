@@ -27,6 +27,10 @@
 
 ## Prise en main
 
+[Télécharger le jeu de données (OneDrive)](https://1drv.ms/u/c/fe8347250d266d29/IQBhF-LTyKpLTZLfaRiCAx79AbXC_SSnKI6Qzs3AUbaR2Xk?e=tRtaAX) · [Modèles YOLO26 (Hugging Face)](https://huggingface.co/yihong1120/Construction-Hazard-Classification) · [Résultats](https://huggingface.co/yihong1120/Construction-Hazard-Classification/blob/main/BENCHMARKS.md)
+
+Une autorisation peut être nécessaire. Les mesures comparent cinq modèles PyTorch et dix moteurs TensorRT sur le jeu de validation original.
+
 Placez les dossiers locaux à côté de ce README. Le dépôt Git ne contient que des exemples. Exécutez les commandes à la racine du jeu de données.
 
 ```text

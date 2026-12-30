@@ -27,6 +27,10 @@
 
 ## 快速開始
 
+[下載資料集 (OneDrive)](https://1drv.ms/u/c/fe8347250d266d29/IQBhF-LTyKpLTZLfaRiCAx79AbXC_SSnKI6Qzs3AUbaR2Xk?e=tRtaAX) · [YOLO26 模型 (Hugging Face)](https://huggingface.co/yihong1120/Construction-Hazard-Classification) · [評測結果](https://huggingface.co/yihong1120/Construction-Hazard-Classification/blob/main/BENCHMARKS.md)
+
+存取連結可能需要權限。評測使用原始驗證集，比較 5 個 PyTorch 權重與 10 個 TensorRT 引擎。
+
 Git 儲存庫只收錄範例圖。將本機完整資料夾放在 README 同一層，從該目錄執行以下指令。
 
 ```text
